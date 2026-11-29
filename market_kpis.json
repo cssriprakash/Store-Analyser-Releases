@@ -1,0 +1,3140 @@
+{
+  "updated_at": "2026-11-29 14:53",
+  "regions": {
+    "East": {
+      "atv": 7985,
+      "abs": 3.84,
+      "asp": 2081,
+      "states": {
+        "Arunachal Pradesh": {
+          "atv": 12498,
+          "abs": 3.2,
+          "asp": 3901,
+          "cities": {
+            "Itanagar": {
+              "atv": 12498,
+              "abs": 3.2,
+              "asp": 3901
+            }
+          }
+        },
+        "Assam": {
+          "atv": 9393,
+          "abs": 3.19,
+          "asp": 2947,
+          "cities": {
+            "Barpeta Road": {
+              "atv": 3907,
+              "abs": 2.56,
+              "asp": 1528
+            },
+            "Guwahati": {
+              "atv": 10565,
+              "abs": 3.33,
+              "asp": 3176
+            },
+            "Silchar": {
+              "atv": 6248,
+              "abs": 2.71,
+              "asp": 2306
+            },
+            "Tinsukia": {
+              "atv": 6753,
+              "abs": 3.58,
+              "asp": 1884
+            }
+          }
+        },
+        "Bihar": {
+          "atv": 8246,
+          "abs": 3.9,
+          "asp": 2112,
+          "cities": {
+            "AURANGABAD-Bihar": {
+              "atv": 6194,
+              "abs": 3.48,
+              "asp": 1781
+            },
+            "Areraj": {
+              "atv": 4258,
+              "abs": 3.12,
+              "asp": 1364
+            },
+            "Arrah": {
+              "atv": 8254,
+              "abs": 4.75,
+              "asp": 1737
+            },
+            "Bagaha": {
+              "atv": 3705,
+              "abs": 2.95,
+              "asp": 1254
+            },
+            "Banka": {
+              "atv": 5482,
+              "abs": 3.93,
+              "asp": 1395
+            },
+            "Barbigha": {
+              "atv": 6142,
+              "abs": 3.56,
+              "asp": 1724
+            },
+            "Barh": {
+              "atv": 5879,
+              "abs": 3.63,
+              "asp": 1619
+            },
+            "Begusarai": {
+              "atv": 8148,
+              "abs": 4.33,
+              "asp": 1881
+            },
+            "Benipatti": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Bettiah": {
+              "atv": 6478,
+              "abs": 3.7,
+              "asp": 1753
+            },
+            "Bhabhua": {
+              "atv": 5035,
+              "abs": 3.44,
+              "asp": 1463
+            },
+            "Bhagalpur": {
+              "atv": 10003,
+              "abs": 4.16,
+              "asp": 2407
+            },
+            "Bihar Sharif": {
+              "atv": 9462,
+              "abs": 3.65,
+              "asp": 2590
+            },
+            "Bihta": {
+              "atv": 9968,
+              "abs": 4.55,
+              "asp": 2192
+            },
+            "Buxar": {
+              "atv": 6487,
+              "abs": 3.87,
+              "asp": 1676
+            },
+            "Chakia": {
+              "atv": 5540,
+              "abs": 3.54,
+              "asp": 1564
+            },
+            "Chappra": {
+              "atv": 7362,
+              "abs": 4.12,
+              "asp": 1788
+            },
+            "Dalsinghsarai": {
+              "atv": 6213,
+              "abs": 3.59,
+              "asp": 1733
+            },
+            "Darbhanga": {
+              "atv": 7368,
+              "abs": 3.53,
+              "asp": 2086
+            },
+            "Daudnagar": {
+              "atv": 4385,
+              "abs": 3.13,
+              "asp": 1403
+            },
+            "Dehri-On-Sone": {
+              "atv": 5740,
+              "abs": 3.44,
+              "asp": 1667
+            },
+            "Forbesganj": {
+              "atv": 8824,
+              "abs": 4.14,
+              "asp": 2131
+            },
+            "Gaya": {
+              "atv": 8121,
+              "abs": 4.12,
+              "asp": 1970
+            },
+            "Gopalgunj": {
+              "atv": 9705,
+              "abs": 3.85,
+              "asp": 2520
+            },
+            "Hajipur": {
+              "atv": 8263,
+              "abs": 3.5,
+              "asp": 2363
+            },
+            "Hazipur": {
+              "atv": 9640,
+              "abs": 4.02,
+              "asp": 2399
+            },
+            "Hilsa": {
+              "atv": 4801,
+              "abs": 3.38,
+              "asp": 1422
+            },
+            "Islampur": {
+              "atv": 5542,
+              "abs": 4.05,
+              "asp": 1369
+            },
+            "Jainagar": {
+              "atv": 6845,
+              "abs": 6.14,
+              "asp": 1115
+            },
+            "Jamalpur": {
+              "atv": 5063,
+              "abs": 2.91,
+              "asp": 1742
+            },
+            "Jamui": {
+              "atv": 7623,
+              "abs": 3.94,
+              "asp": 1934
+            },
+            "Jandaha": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Jehanabad": {
+              "atv": 7759,
+              "abs": 4.19,
+              "asp": 1853
+            },
+            "Kahalgaon": {
+              "atv": 8753,
+              "abs": 4.47,
+              "asp": 1960
+            },
+            "Katihar": {
+              "atv": 8964,
+              "abs": 3.37,
+              "asp": 2664
+            },
+            "Khagaria": {
+              "atv": 8623,
+              "abs": 4.12,
+              "asp": 2093
+            },
+            "Kishanganj": {
+              "atv": 4019,
+              "abs": 2.78,
+              "asp": 1444
+            },
+            "Kurthaul": {
+              "atv": 4623,
+              "abs": 2.83,
+              "asp": 1635
+            },
+            "Laheria Sarai": {
+              "atv": 4911,
+              "abs": 3.1,
+              "asp": 1582
+            },
+            "Lakhisarai": {
+              "atv": 5819,
+              "abs": 3.24,
+              "asp": 1797
+            },
+            "Lalganj": {
+              "atv": 5541,
+              "abs": 3.38,
+              "asp": 1642
+            },
+            "Madhepura": {
+              "atv": 5454,
+              "abs": 2.89,
+              "asp": 1889
+            },
+            "Madhubani": {
+              "atv": 6756,
+              "abs": 3.45,
+              "asp": 1956
+            },
+            "Mahua": {
+              "atv": 5450,
+              "abs": 3.02,
+              "asp": 1803
+            },
+            "Manpur": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Masaurhi": {
+              "atv": 8999,
+              "abs": 4.46,
+              "asp": 2019
+            },
+            "Mirganj": {
+              "atv": 7212,
+              "abs": 3.56,
+              "asp": 2026
+            },
+            "Mohiuddin Nagar": {
+              "atv": 4771,
+              "abs": 3.16,
+              "asp": 1511
+            },
+            "Mokama": {
+              "atv": 6250,
+              "abs": 4.44,
+              "asp": 1408
+            },
+            "Motihari": {
+              "atv": 10331,
+              "abs": 5.06,
+              "asp": 2043
+            },
+            "Munger": {
+              "atv": 8789,
+              "abs": 3.99,
+              "asp": 2204
+            },
+            "Muzaffarpur": {
+              "atv": 11159,
+              "abs": 4.09,
+              "asp": 2726
+            },
+            "Narkatiyaganj": {
+              "atv": 4427,
+              "abs": 3.48,
+              "asp": 1273
+            },
+            "Naugachhia": {
+              "atv": 7819,
+              "abs": 6.04,
+              "asp": 1295
+            },
+            "Nawada": {
+              "atv": 8217,
+              "abs": 4.82,
+              "asp": 1705
+            },
+            "Patna": {
+              "atv": 10277,
+              "abs": 4.21,
+              "asp": 2442
+            },
+            "Purnea": {
+              "atv": 9551,
+              "abs": 4.02,
+              "asp": 2378
+            },
+            "Raxaul": {
+              "atv": 8093,
+              "abs": 4.32,
+              "asp": 1873
+            },
+            "Rosera": {
+              "atv": 3499,
+              "abs": 3.35,
+              "asp": 1045
+            },
+            "Saharsa": {
+              "atv": 7179,
+              "abs": 3.85,
+              "asp": 1865
+            },
+            "Samastipur": {
+              "atv": 7943,
+              "abs": 4.29,
+              "asp": 1850
+            },
+            "Saraiya Kothi": {
+              "atv": 4626,
+              "abs": 3.47,
+              "asp": 1332
+            },
+            "Sasaram": {
+              "atv": 6408,
+              "abs": 3.59,
+              "asp": 1787
+            },
+            "Sheikhpura": {
+              "atv": 3473,
+              "abs": 2.99,
+              "asp": 1161
+            },
+            "Sitamarhi": {
+              "atv": 7137,
+              "abs": 3.79,
+              "asp": 1885
+            },
+            "Siwan": {
+              "atv": 9706,
+              "abs": 3.87,
+              "asp": 2509
+            },
+            "Supaul": {
+              "atv": 4821,
+              "abs": 2.79,
+              "asp": 1730
+            },
+            "Sursand": {
+              "atv": 5703,
+              "abs": 3.38,
+              "asp": 1685
+            },
+            "Wazirgunj": {
+              "atv": 3807,
+              "abs": 3.46,
+              "asp": 1102
+            }
+          }
+        },
+        "Jharkhand": {
+          "atv": 7122,
+          "abs": 3.82,
+          "asp": 1864,
+          "cities": {
+            "Bokaro": {
+              "atv": 7308,
+              "abs": 3.88,
+              "asp": 1883
+            },
+            "Chas": {
+              "atv": 5071,
+              "abs": 3.59,
+              "asp": 1415
+            },
+            "Chatra": {
+              "atv": 5130,
+              "abs": 4.86,
+              "asp": 1055
+            },
+            "Daltonganj": {
+              "atv": 7172,
+              "abs": 3.8,
+              "asp": 1886
+            },
+            "Deodhar": {
+              "atv": 5977,
+              "abs": 3.02,
+              "asp": 1977
+            },
+            "Dhanbad": {
+              "atv": 10180,
+              "abs": 4.16,
+              "asp": 2447
+            },
+            "Dumka": {
+              "atv": 4804,
+              "abs": 3.09,
+              "asp": 1553
+            },
+            "Garhwa": {
+              "atv": 8435,
+              "abs": 5.15,
+              "asp": 1638
+            },
+            "Giridih": {
+              "atv": 3872,
+              "abs": 2.65,
+              "asp": 1464
+            },
+            "Godda": {
+              "atv": 4577,
+              "abs": 3.96,
+              "asp": 1155
+            },
+            "Hazaribag": {
+              "atv": 5722,
+              "abs": 4.15,
+              "asp": 1380
+            },
+            "Jamshedpur": {
+              "atv": 7821,
+              "abs": 3.82,
+              "asp": 2046
+            },
+            "Jamtara": {
+              "atv": 3298,
+              "abs": 2.4,
+              "asp": 1375
+            },
+            "Jhumri Telaiya": {
+              "atv": 4565,
+              "abs": 3.21,
+              "asp": 1422
+            },
+            "Pakur": {
+              "atv": 3863,
+              "abs": 3.19,
+              "asp": 1210
+            },
+            "Phusro": {
+              "atv": 3444,
+              "abs": 2.64,
+              "asp": 1307
+            },
+            "Ramgarh Cantt": {
+              "atv": 7452,
+              "abs": 5.33,
+              "asp": 1399
+            },
+            "Ranchi": {
+              "atv": 9029,
+              "abs": 4.24,
+              "asp": 2128
+            },
+            "Sahibganj": {
+              "atv": 2746,
+              "abs": 2.44,
+              "asp": 1123
+            }
+          }
+        },
+        "Meghalaya": {
+          "atv": 8080,
+          "abs": 3.39,
+          "asp": 2383,
+          "cities": {
+            "Shillong": {
+              "atv": 8080,
+              "abs": 3.39,
+              "asp": 2383
+            }
+          }
+        },
+        "New Store": {
+          "atv": 0,
+          "abs": 0.0,
+          "asp": 0,
+          "cities": {
+            "New Store": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            }
+          }
+        },
+        "Odisha": {
+          "atv": 6416,
+          "abs": 3.48,
+          "asp": 1843,
+          "cities": {
+            "Angul": {
+              "atv": 5316,
+              "abs": 3.23,
+              "asp": 1645
+            },
+            "Balasore": {
+              "atv": 4087,
+              "abs": 2.73,
+              "asp": 1496
+            },
+            "Bargarh": {
+              "atv": 4161,
+              "abs": 2.75,
+              "asp": 1513
+            },
+            "Baripada": {
+              "atv": 3995,
+              "abs": 3.1,
+              "asp": 1290
+            },
+            "Berhampur": {
+              "atv": 4705,
+              "abs": 3.29,
+              "asp": 1428
+            },
+            "Bhadrak": {
+              "atv": 2889,
+              "abs": 3.68,
+              "asp": 786
+            },
+            "Bhubaneshwar": {
+              "atv": 8478,
+              "abs": 4.26,
+              "asp": 1988
+            },
+            "Bhubaneswar": {
+              "atv": 8002,
+              "abs": 3.74,
+              "asp": 2140
+            },
+            "Cuttack": {
+              "atv": 6487,
+              "abs": 3.06,
+              "asp": 2122
+            },
+            "Jajpur": {
+              "atv": 5764,
+              "abs": 4.0,
+              "asp": 1441
+            },
+            "Jatni": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Jharsuguda": {
+              "atv": 5218,
+              "abs": 3.21,
+              "asp": 1625
+            },
+            "Paralakhemundi": {
+              "atv": 3825,
+              "abs": 3.72,
+              "asp": 1027
+            },
+            "Rourkela": {
+              "atv": 6894,
+              "abs": 3.73,
+              "asp": 1848
+            },
+            "Sambhalpur": {
+              "atv": 6581,
+              "abs": 3.27,
+              "asp": 2016
+            }
+          }
+        },
+        "Sikkim": {
+          "atv": 9575,
+          "abs": 2.52,
+          "asp": 3795,
+          "cities": {
+            "Gangtok": {
+              "atv": 9575,
+              "abs": 2.52,
+              "asp": 3795
+            }
+          }
+        },
+        "Tripura": {
+          "atv": 7429,
+          "abs": 2.71,
+          "asp": 2741,
+          "cities": {
+            "Agartalla": {
+              "atv": 7429,
+              "abs": 2.71,
+              "asp": 2741
+            }
+          }
+        },
+        "West Bengal": {
+          "atv": 8193,
+          "abs": 3.9,
+          "asp": 2099,
+          "cities": {
+            "Alipurduar": {
+              "atv": 5189,
+              "abs": 2.27,
+              "asp": 2281
+            },
+            "Arambagh": {
+              "atv": 5412,
+              "abs": 2.33,
+              "asp": 2322
+            },
+            "Asansol": {
+              "atv": 12512,
+              "abs": 5.1,
+              "asp": 2454
+            },
+            "Balurghat": {
+              "atv": 3422,
+              "abs": 2.18,
+              "asp": 1568
+            },
+            "Bangoan": {
+              "atv": 3494,
+              "abs": 2.53,
+              "asp": 1380
+            },
+            "Bankura": {
+              "atv": 7085,
+              "abs": 2.87,
+              "asp": 2465
+            },
+            "Barasat": {
+              "atv": 6061,
+              "abs": 2.68,
+              "asp": 2264
+            },
+            "Baruipur": {
+              "atv": 6720,
+              "abs": 4.42,
+              "asp": 1519
+            },
+            "Basirhat": {
+              "atv": 4716,
+              "abs": 4.05,
+              "asp": 1166
+            },
+            "Bolpur": {
+              "atv": 4635,
+              "abs": 2.24,
+              "asp": 2068
+            },
+            "Burdwan": {
+              "atv": 7748,
+              "abs": 3.16,
+              "asp": 2451
+            },
+            "Chakdaha": {
+              "atv": 3356,
+              "abs": 2.58,
+              "asp": 1299
+            },
+            "Chandan Nagar": {
+              "atv": 7109,
+              "abs": 3.08,
+              "asp": 2312
+            },
+            "Chinsurah": {
+              "atv": 4398,
+              "abs": 2.28,
+              "asp": 1930
+            },
+            "Contai": {
+              "atv": 4296,
+              "abs": 2.94,
+              "asp": 1462
+            },
+            "Cooch Behar": {
+              "atv": 6814,
+              "abs": 2.52,
+              "asp": 2705
+            },
+            "Dhupguri": {
+              "atv": 3475,
+              "abs": 2.82,
+              "asp": 1232
+            },
+            "Durgapur": {
+              "atv": 7731,
+              "abs": 3.52,
+              "asp": 2197
+            },
+            "Falakata": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Gangarampur": {
+              "atv": 3855,
+              "abs": 2.88,
+              "asp": 1338
+            },
+            "Habra": {
+              "atv": 6333,
+              "abs": 3.32,
+              "asp": 1909
+            },
+            "Haldia": {
+              "atv": 4326,
+              "abs": 2.84,
+              "asp": 1521
+            },
+            "Jaigaon": {
+              "atv": 8131,
+              "abs": 5.95,
+              "asp": 1367
+            },
+            "Jalpaiguri": {
+              "atv": 4942,
+              "abs": 2.92,
+              "asp": 1694
+            },
+            "Kanchrapara": {
+              "atv": 7620,
+              "abs": 3.01,
+              "asp": 2535
+            },
+            "Khagra": {
+              "atv": 5296,
+              "abs": 2.56,
+              "asp": 2065
+            },
+            "Kharagpur": {
+              "atv": 5130,
+              "abs": 2.89,
+              "asp": 1773
+            },
+            "Kolkata": {
+              "atv": 10654,
+              "abs": 4.97,
+              "asp": 2142
+            },
+            "Krishnanagar": {
+              "atv": 5843,
+              "abs": 2.67,
+              "asp": 2189
+            },
+            "Madhyamgram": {
+              "atv": 3567,
+              "abs": 2.2,
+              "asp": 1625
+            },
+            "Maheshtala": {
+              "atv": 8337,
+              "abs": 8.8,
+              "asp": 947
+            },
+            "Malda": {
+              "atv": 7018,
+              "abs": 2.95,
+              "asp": 2379
+            },
+            "Midnapore": {
+              "atv": 5242,
+              "abs": 2.5,
+              "asp": 2095
+            },
+            "Naihati": {
+              "atv": 5019,
+              "abs": 3.11,
+              "asp": 1616
+            },
+            "Nalhati": {
+              "atv": 3756,
+              "abs": 2.92,
+              "asp": 1287
+            },
+            "Purulia": {
+              "atv": 7799,
+              "abs": 2.96,
+              "asp": 2637
+            },
+            "Raghunathganj": {
+              "atv": 4616,
+              "abs": 2.45,
+              "asp": 1885
+            },
+            "Raiganj": {
+              "atv": 5730,
+              "abs": 2.7,
+              "asp": 2121
+            },
+            "Rampurhat": {
+              "atv": 3689,
+              "abs": 2.58,
+              "asp": 1433
+            },
+            "Ranaghat": {
+              "atv": 4011,
+              "abs": 2.33,
+              "asp": 1719
+            },
+            "Serampore": {
+              "atv": 6607,
+              "abs": 3.15,
+              "asp": 2099
+            },
+            "Siliguri": {
+              "atv": 9957,
+              "abs": 4.17,
+              "asp": 2390
+            },
+            "Singur": {
+              "atv": 3697,
+              "abs": 2.69,
+              "asp": 1376
+            },
+            "Sodepur": {
+              "atv": 6094,
+              "abs": 2.44,
+              "asp": 2498
+            },
+            "Sonarpur": {
+              "atv": 4409,
+              "abs": 3.86,
+              "asp": 1143
+            },
+            "Titagarh": {
+              "atv": 4842,
+              "abs": 2.94,
+              "asp": 1647
+            },
+            "Uluberia": {
+              "atv": 4567,
+              "abs": 2.84,
+              "asp": 1608
+            },
+            "Uttarpara": {
+              "atv": 4426,
+              "abs": 2.92,
+              "asp": 1517
+            }
+          }
+        }
+      }
+    },
+    "North": {
+      "atv": 8585,
+      "abs": 4.4,
+      "asp": 1950,
+      "states": {
+        "Chandigarh": {
+          "atv": 9575,
+          "abs": 4.04,
+          "asp": 2372,
+          "cities": {
+            "Chandigarh": {
+              "atv": 9575,
+              "abs": 4.04,
+              "asp": 2372
+            }
+          }
+        },
+        "Delhi": {
+          "atv": 11310,
+          "abs": 4.43,
+          "asp": 2555,
+          "cities": {
+            "NCR - Delhi": {
+              "atv": 11310,
+              "abs": 4.43,
+              "asp": 2555
+            }
+          }
+        },
+        "Haryana": {
+          "atv": 8570,
+          "abs": 3.96,
+          "asp": 2163,
+          "cities": {
+            "Ambal Cantt": {
+              "atv": 6904,
+              "abs": 4.2,
+              "asp": 1642
+            },
+            "Bahadurgarh": {
+              "atv": 3140,
+              "abs": 2.65,
+              "asp": 1185
+            },
+            "Bhiwani": {
+              "atv": 7368,
+              "abs": 5.79,
+              "asp": 1272
+            },
+            "Charkhi Dadri": {
+              "atv": 6942,
+              "abs": 5.25,
+              "asp": 1322
+            },
+            "Gurgaon": {
+              "atv": 10319,
+              "abs": 2.98,
+              "asp": 3465
+            },
+            "Hisar": {
+              "atv": 6843,
+              "abs": 4.03,
+              "asp": 1699
+            },
+            "Jhajjar": {
+              "atv": 7024,
+              "abs": 4.16,
+              "asp": 1688
+            },
+            "Jind": {
+              "atv": 6622,
+              "abs": 4.75,
+              "asp": 1396
+            },
+            "Karnal": {
+              "atv": 8441,
+              "abs": 5.53,
+              "asp": 1526
+            },
+            "NCR - Faridabad": {
+              "atv": 11127,
+              "abs": 4.49,
+              "asp": 2481
+            },
+            "NCR - Gurgaon": {
+              "atv": 12870,
+              "abs": 3.07,
+              "asp": 4194
+            },
+            "Palwal": {
+              "atv": 6140,
+              "abs": 4.35,
+              "asp": 1411
+            },
+            "Panchkula": {
+              "atv": 13221,
+              "abs": 4.41,
+              "asp": 2997
+            },
+            "Rewari": {
+              "atv": 7657,
+              "abs": 5.19,
+              "asp": 1474
+            },
+            "Rohtak": {
+              "atv": 9694,
+              "abs": 5.59,
+              "asp": 1735
+            },
+            "Sirsa": {
+              "atv": 4277,
+              "abs": 3.33,
+              "asp": 1286
+            },
+            "Sonipat": {
+              "atv": 9888,
+              "abs": 6.33,
+              "asp": 1561
+            },
+            "Yamunanagar": {
+              "atv": 4120,
+              "abs": 3.47,
+              "asp": 1187
+            }
+          }
+        },
+        "Himachal Pradesh": {
+          "atv": 5871,
+          "abs": 3.5,
+          "asp": 1676,
+          "cities": {
+            "Kangra": {
+              "atv": 5494,
+              "abs": 3.47,
+              "asp": 1582
+            },
+            "Solan": {
+              "atv": 7891,
+              "abs": 3.65,
+              "asp": 2160
+            }
+          }
+        },
+        "Jammu & Kashmir": {
+          "atv": 6698,
+          "abs": 3.45,
+          "asp": 1939,
+          "cities": {
+            "Srinagar": {
+              "atv": 7202,
+              "abs": 3.27,
+              "asp": 2203
+            },
+            "Udhampur": {
+              "atv": 6277,
+              "abs": 3.61,
+              "asp": 1740
+            }
+          }
+        },
+        "New Store": {
+          "atv": 0,
+          "abs": 0.0,
+          "asp": 0,
+          "cities": {
+            "New Store": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            }
+          }
+        },
+        "Punjab": {
+          "atv": 8371,
+          "abs": 4.35,
+          "asp": 1925,
+          "cities": {
+            "Abohar": {
+              "atv": 2976,
+              "abs": 2.84,
+              "asp": 1046
+            },
+            "Amritsar": {
+              "atv": 13668,
+              "abs": 5.88,
+              "asp": 2325
+            },
+            "Barnala": {
+              "atv": 833,
+              "abs": 2.0,
+              "asp": 417
+            },
+            "Bathinda": {
+              "atv": 8433,
+              "abs": 5.23,
+              "asp": 1611
+            },
+            "Ferozepur City": {
+              "atv": 3770,
+              "abs": 2.88,
+              "asp": 1310
+            },
+            "Gurudaspur": {
+              "atv": 12557,
+              "abs": 6.38,
+              "asp": 1968
+            },
+            "Hoshiyarpur": {
+              "atv": 15934,
+              "abs": 6.09,
+              "asp": 2618
+            },
+            "Jalandhar": {
+              "atv": 11674,
+              "abs": 4.92,
+              "asp": 2373
+            },
+            "Kapurthala": {
+              "atv": 12797,
+              "abs": 7.85,
+              "asp": 1631
+            },
+            "Ludhiana": {
+              "atv": 9192,
+              "abs": 4.5,
+              "asp": 2040
+            },
+            "Moga": {
+              "atv": 8766,
+              "abs": 5.08,
+              "asp": 1725
+            },
+            "Mohali": {
+              "atv": 6562,
+              "abs": 4.18,
+              "asp": 1570
+            },
+            "Nawanshahar": {
+              "atv": 13536,
+              "abs": 5.54,
+              "asp": 2442
+            },
+            "Pathankot": {
+              "atv": 7483,
+              "abs": 3.95,
+              "asp": 1896
+            },
+            "Patiala": {
+              "atv": 4802,
+              "abs": 3.19,
+              "asp": 1507
+            },
+            "Sangrur": {
+              "atv": 8755,
+              "abs": 4.79,
+              "asp": 1828
+            }
+          }
+        },
+        "Rajasthan": {
+          "atv": 6973,
+          "abs": 4.75,
+          "asp": 1468,
+          "cities": {
+            "Abu Road": {
+              "atv": 1405,
+              "abs": 2.0,
+              "asp": 702
+            },
+            "Ajmer": {
+              "atv": 8162,
+              "abs": 5.03,
+              "asp": 1624
+            },
+            "Alwar": {
+              "atv": 9604,
+              "abs": 5.18,
+              "asp": 1855
+            },
+            "Banswara": {
+              "atv": 3585,
+              "abs": 4.97,
+              "asp": 722
+            },
+            "Barmer": {
+              "atv": 4536,
+              "abs": 4.92,
+              "asp": 922
+            },
+            "Beawar": {
+              "atv": 5137,
+              "abs": 4.77,
+              "asp": 1078
+            },
+            "Bharatpur": {
+              "atv": 6493,
+              "abs": 5.07,
+              "asp": 1280
+            },
+            "Bhilwara": {
+              "atv": 14921,
+              "abs": 13.0,
+              "asp": 1147
+            },
+            "Bhiwadi": {
+              "atv": 11505,
+              "abs": 3.64,
+              "asp": 3161
+            },
+            "Bikaner": {
+              "atv": 8604,
+              "abs": 5.23,
+              "asp": 1645
+            },
+            "Chomu": {
+              "atv": 6862,
+              "abs": 5.66,
+              "asp": 1212
+            },
+            "Ganganagar": {
+              "atv": 4612,
+              "abs": 3.26,
+              "asp": 1416
+            },
+            "Hanumangarh": {
+              "atv": 3961,
+              "abs": 3.22,
+              "asp": 1230
+            },
+            "Jaipur": {
+              "atv": 8239,
+              "abs": 5.29,
+              "asp": 1557
+            },
+            "Jodhpur": {
+              "atv": 6370,
+              "abs": 4.6,
+              "asp": 1383
+            },
+            "Kankroli": {
+              "atv": 3669,
+              "abs": 5.65,
+              "asp": 649
+            },
+            "Kota": {
+              "atv": 7318,
+              "abs": 4.33,
+              "asp": 1691
+            },
+            "Nagaur": {
+              "atv": 5014,
+              "abs": 5.5,
+              "asp": 912
+            },
+            "Nokha": {
+              "atv": 5773,
+              "abs": 4.91,
+              "asp": 1176
+            },
+            "Sanganer": {
+              "atv": 23319,
+              "abs": 11.64,
+              "asp": 2004
+            },
+            "SardarShahar": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Shahpura": {
+              "atv": 3994,
+              "abs": 4.64,
+              "asp": 861
+            },
+            "Sikar": {
+              "atv": 6967,
+              "abs": 4.82,
+              "asp": 1445
+            },
+            "SriGanganagar": {
+              "atv": 4846,
+              "abs": 3.44,
+              "asp": 1409
+            },
+            "Udaipur": {
+              "atv": 9659,
+              "abs": 4.66,
+              "asp": 2074
+            },
+            "pali": {
+              "atv": 5943,
+              "abs": 3.92,
+              "asp": 1514
+            }
+          }
+        },
+        "Uttar Pradesh": {
+          "atv": 8597,
+          "abs": 4.48,
+          "asp": 1919,
+          "cities": {
+            "Agra": {
+              "atv": 8987,
+              "abs": 4.65,
+              "asp": 1932
+            },
+            "Akbarpur": {
+              "atv": 8036,
+              "abs": 4.12,
+              "asp": 1951
+            },
+            "Aligarh": {
+              "atv": 10304,
+              "abs": 4.69,
+              "asp": 2198
+            },
+            "Allahabad": {
+              "atv": 7910,
+              "abs": 3.87,
+              "asp": 2045
+            },
+            "Auraiya": {
+              "atv": 5137,
+              "abs": 3.37,
+              "asp": 1527
+            },
+            "Ayodhya": {
+              "atv": 6864,
+              "abs": 4.76,
+              "asp": 1441
+            },
+            "Azamgarh": {
+              "atv": 7854,
+              "abs": 4.02,
+              "asp": 1955
+            },
+            "Bahraich": {
+              "atv": 4523,
+              "abs": 3.64,
+              "asp": 1244
+            },
+            "Ballia": {
+              "atv": 8173,
+              "abs": 5.52,
+              "asp": 1480
+            },
+            "Balrampur": {
+              "atv": 5222,
+              "abs": 3.49,
+              "asp": 1495
+            },
+            "Banda": {
+              "atv": 7503,
+              "abs": 6.31,
+              "asp": 1189
+            },
+            "Barabanki": {
+              "atv": 5895,
+              "abs": 3.6,
+              "asp": 1636
+            },
+            "Bareilly": {
+              "atv": 6411,
+              "abs": 4.01,
+              "asp": 1600
+            },
+            "Barhalganj": {
+              "atv": 5482,
+              "abs": 3.71,
+              "asp": 1477
+            },
+            "Basti": {
+              "atv": 7861,
+              "abs": 4.46,
+              "asp": 1761
+            },
+            "Bhadohi": {
+              "atv": 4323,
+              "abs": 2.95,
+              "asp": 1467
+            },
+            "Bijnor": {
+              "atv": 10244,
+              "abs": 4.95,
+              "asp": 2071
+            },
+            "Bulandshahar": {
+              "atv": 5046,
+              "abs": 3.06,
+              "asp": 1650
+            },
+            "Deoria": {
+              "atv": 6769,
+              "abs": 3.42,
+              "asp": 1980
+            },
+            "Farrukhabad": {
+              "atv": 6534,
+              "abs": 4.13,
+              "asp": 1582
+            },
+            "Fatehpur": {
+              "atv": 4932,
+              "abs": 3.57,
+              "asp": 1382
+            },
+            "Ghaziabad": {
+              "atv": 14843,
+              "abs": 5.02,
+              "asp": 2960
+            },
+            "Ghazipur": {
+              "atv": 5641,
+              "abs": 3.3,
+              "asp": 1709
+            },
+            "Gonda": {
+              "atv": 6946,
+              "abs": 3.64,
+              "asp": 1907
+            },
+            "Gorakhpur": {
+              "atv": 8571,
+              "abs": 4.23,
+              "asp": 2026
+            },
+            "Hapur": {
+              "atv": 6712,
+              "abs": 4.54,
+              "asp": 1480
+            },
+            "Hardoi": {
+              "atv": 7372,
+              "abs": 4.76,
+              "asp": 1548
+            },
+            "Jaunpur": {
+              "atv": 6804,
+              "abs": 3.39,
+              "asp": 2007
+            },
+            "Jhansi": {
+              "atv": 8286,
+              "abs": 4.77,
+              "asp": 1737
+            },
+            "Kanpur": {
+              "atv": 7159,
+              "abs": 4.25,
+              "asp": 1686
+            },
+            "Khalilabad": {
+              "atv": 5243,
+              "abs": 4.04,
+              "asp": 1297
+            },
+            "Lakhimpur": {
+              "atv": 4048,
+              "abs": 4.56,
+              "asp": 888
+            },
+            "Lucknow": {
+              "atv": 10528,
+              "abs": 4.19,
+              "asp": 2512
+            },
+            "Maharajganj": {
+              "atv": 4388,
+              "abs": 2.97,
+              "asp": 1476
+            },
+            "Mainpuri": {
+              "atv": 8274,
+              "abs": 3.92,
+              "asp": 2113
+            },
+            "Mathura": {
+              "atv": 10342,
+              "abs": 4.87,
+              "asp": 2123
+            },
+            "Mau": {
+              "atv": 5303,
+              "abs": 3.36,
+              "asp": 1578
+            },
+            "Meerut": {
+              "atv": 9977,
+              "abs": 4.97,
+              "asp": 2009
+            },
+            "Mirzapur": {
+              "atv": 6539,
+              "abs": 3.29,
+              "asp": 1987
+            },
+            "Moradabad": {
+              "atv": 8686,
+              "abs": 4.24,
+              "asp": 2048
+            },
+            "Mughalsarai": {
+              "atv": 6382,
+              "abs": 3.52,
+              "asp": 1815
+            },
+            "Muzaffarnagar": {
+              "atv": 5721,
+              "abs": 4.08,
+              "asp": 1403
+            },
+            "NCR - Ghz": {
+              "atv": 16760,
+              "abs": 11.38,
+              "asp": 1473
+            },
+            "NCR - Modi ngr": {
+              "atv": 10602,
+              "abs": 7.92,
+              "asp": 1338
+            },
+            "NCR - Noida": {
+              "atv": 10545,
+              "abs": 3.64,
+              "asp": 2897
+            },
+            "Noida": {
+              "atv": 7981,
+              "abs": 3.3,
+              "asp": 2421
+            },
+            "Orai": {
+              "atv": 8316,
+              "abs": 4.63,
+              "asp": 1794
+            },
+            "Padrauna": {
+              "atv": 4665,
+              "abs": 3.49,
+              "asp": 1336
+            },
+            "Pratapgarh": {
+              "atv": 5661,
+              "abs": 3.73,
+              "asp": 1518
+            },
+            "RAIBARELI": {
+              "atv": 6678,
+              "abs": 3.68,
+              "asp": 1815
+            },
+            "Raebareli": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Rampur": {
+              "atv": 7153,
+              "abs": 4.45,
+              "asp": 1607
+            },
+            "Robertsganj": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Siddharth Nagar": {
+              "atv": 7405,
+              "abs": 4.16,
+              "asp": 1778
+            },
+            "Sitapur": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Siyana": {
+              "atv": 5036,
+              "abs": 4.46,
+              "asp": 1128
+            },
+            "Sonbhadra": {
+              "atv": 6271,
+              "abs": 3.76,
+              "asp": 1669
+            },
+            "Sultanpur": {
+              "atv": 6770,
+              "abs": 3.47,
+              "asp": 1948
+            },
+            "Unnao": {
+              "atv": 5344,
+              "abs": 4.36,
+              "asp": 1225
+            },
+            "Varanasi": {
+              "atv": 9057,
+              "abs": 4.1,
+              "asp": 2210
+            }
+          }
+        },
+        "Uttarakhand": {
+          "atv": 10102,
+          "abs": 3.79,
+          "asp": 2667,
+          "cities": {
+            "Dehradun": {
+              "atv": 11606,
+              "abs": 3.74,
+              "asp": 3100
+            },
+            "Haldwani": {
+              "atv": 10238,
+              "abs": 4.16,
+              "asp": 2458
+            },
+            "Haridwar": {
+              "atv": 8657,
+              "abs": 3.54,
+              "asp": 2445
+            },
+            "Kashipur": {
+              "atv": 4871,
+              "abs": 3.23,
+              "asp": 1508
+            },
+            "Rishikesh": {
+              "atv": 10226,
+              "abs": 4.15,
+              "asp": 2467
+            },
+            "Roorkee": {
+              "atv": 11992,
+              "abs": 4.68,
+              "asp": 2561
+            },
+            "Srinagar": {
+              "atv": 4454,
+              "abs": 2.44,
+              "asp": 1826
+            }
+          }
+        }
+      }
+    },
+    "South": {
+      "atv": 7392,
+      "abs": 4.34,
+      "asp": 1704,
+      "states": {
+        "Andhra Pradesh": {
+          "atv": 7007,
+          "abs": 4.19,
+          "asp": 1672,
+          "cities": {
+            "Amalapuram": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Bhimavaram": {
+              "atv": 7613,
+              "abs": 4.52,
+              "asp": 1683
+            },
+            "Chittoor": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Cuddapah": {
+              "atv": 8426,
+              "abs": 3.34,
+              "asp": 2525
+            },
+            "Eluru": {
+              "atv": 5777,
+              "abs": 5.38,
+              "asp": 1074
+            },
+            "Gopalapatnam": {
+              "atv": 2325,
+              "abs": 2.66,
+              "asp": 873
+            },
+            "Gudivada": {
+              "atv": 2965,
+              "abs": 2.83,
+              "asp": 1046
+            },
+            "Guntur": {
+              "atv": 8143,
+              "abs": 4.48,
+              "asp": 1816
+            },
+            "Kakinada": {
+              "atv": 5728,
+              "abs": 4.26,
+              "asp": 1345
+            },
+            "Kurnool": {
+              "atv": 7442,
+              "abs": 4.33,
+              "asp": 1720
+            },
+            "Madanapalle": {
+              "atv": 4960,
+              "abs": 3.8,
+              "asp": 1307
+            },
+            "Nandyal": {
+              "atv": 5456,
+              "abs": 3.78,
+              "asp": 1443
+            },
+            "Narsannapet": {
+              "atv": 3418,
+              "abs": 3.37,
+              "asp": 1015
+            },
+            "Narsaraopet": {
+              "atv": 4556,
+              "abs": 4.36,
+              "asp": 1045
+            },
+            "Nellore": {
+              "atv": 7781,
+              "abs": 4.27,
+              "asp": 1824
+            },
+            "Ongole": {
+              "atv": 7548,
+              "abs": 5.18,
+              "asp": 1458
+            },
+            "Poranki": {
+              "atv": 2911,
+              "abs": 2.91,
+              "asp": 1000
+            },
+            "Rajhamundry": {
+              "atv": 4259,
+              "abs": 2.9,
+              "asp": 1470
+            },
+            "Srikakulam": {
+              "atv": 3961,
+              "abs": 3.8,
+              "asp": 1043
+            },
+            "Tanuku": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Tirupati": {
+              "atv": 7451,
+              "abs": 3.72,
+              "asp": 2003
+            },
+            "Vijayawada": {
+              "atv": 10273,
+              "abs": 4.66,
+              "asp": 2204
+            },
+            "Visakhapatnam": {
+              "atv": 8981,
+              "abs": 4.8,
+              "asp": 1870
+            },
+            "Vizianagaram": {
+              "atv": 5295,
+              "abs": 4.43,
+              "asp": 1196
+            }
+          }
+        },
+        "Karnataka": {
+          "atv": 7031,
+          "abs": 4.08,
+          "asp": 1722,
+          "cities": {
+            "Bagalkot": {
+              "atv": 5474,
+              "abs": 4.45,
+              "asp": 1231
+            },
+            "Bangalore": {
+              "atv": 8323,
+              "abs": 4.31,
+              "asp": 1931
+            },
+            "Basavan Bagewadi": {
+              "atv": 3313,
+              "abs": 2.96,
+              "asp": 1120
+            },
+            "Belagavi": {
+              "atv": 6716,
+              "abs": 4.02,
+              "asp": 1669
+            },
+            "Belgaum": {
+              "atv": 5448,
+              "abs": 3.75,
+              "asp": 1453
+            },
+            "Bellary": {
+              "atv": 5956,
+              "abs": 3.51,
+              "asp": 1695
+            },
+            "Bidar": {
+              "atv": 5048,
+              "abs": 3.55,
+              "asp": 1420
+            },
+            "Bijapur": {
+              "atv": 5936,
+              "abs": 4.11,
+              "asp": 1443
+            },
+            "Chikamaglur": {
+              "atv": 5243,
+              "abs": 4.29,
+              "asp": 1223
+            },
+            "Chitradurga": {
+              "atv": 5861,
+              "abs": 3.77,
+              "asp": 1556
+            },
+            "Davangere": {
+              "atv": 7433,
+              "abs": 4.94,
+              "asp": 1504
+            },
+            "Dharwad": {
+              "atv": 5305,
+              "abs": 3.49,
+              "asp": 1519
+            },
+            "Gangavati": {
+              "atv": 4829,
+              "abs": 3.9,
+              "asp": 1237
+            },
+            "Gokak": {
+              "atv": 3973,
+              "abs": 3.38,
+              "asp": 1176
+            },
+            "Hassan": {
+              "atv": 5511,
+              "abs": 3.62,
+              "asp": 1523
+            },
+            "Hospet": {
+              "atv": 5513,
+              "abs": 3.62,
+              "asp": 1522
+            },
+            "Hubli": {
+              "atv": 6893,
+              "abs": 4.3,
+              "asp": 1604
+            },
+            "Kalaburagi": {
+              "atv": 6371,
+              "abs": 4.27,
+              "asp": 1493
+            },
+            "Karkala": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Karwar": {
+              "atv": 3901,
+              "abs": 3.48,
+              "asp": 1120
+            },
+            "Kolar": {
+              "atv": 4479,
+              "abs": 3.81,
+              "asp": 1176
+            },
+            "Koppal": {
+              "atv": 3905,
+              "abs": 3.47,
+              "asp": 1127
+            },
+            "Mandya": {
+              "atv": 6771,
+              "abs": 3.76,
+              "asp": 1801
+            },
+            "Mangalore": {
+              "atv": 5261,
+              "abs": 3.3,
+              "asp": 1595
+            },
+            "Mysore": {
+              "atv": 7199,
+              "abs": 3.65,
+              "asp": 1974
+            },
+            "Ranibennur": {
+              "atv": 3836,
+              "abs": 3.42,
+              "asp": 1122
+            },
+            "Shimoga": {
+              "atv": 4586,
+              "abs": 3.36,
+              "asp": 1363
+            },
+            "Sirsi": {
+              "atv": 3117,
+              "abs": 2.73,
+              "asp": 1140
+            },
+            "Tumkur": {
+              "atv": 6448,
+              "abs": 4.24,
+              "asp": 1521
+            }
+          }
+        },
+        "Kerala": {
+          "atv": 8262,
+          "abs": 3.94,
+          "asp": 2099,
+          "cities": {
+            "Aluva": {
+              "atv": 5444,
+              "abs": 4.26,
+              "asp": 1277
+            },
+            "Angamaly": {
+              "atv": 7680,
+              "abs": 3.16,
+              "asp": 2430
+            },
+            "Kannur": {
+              "atv": 8281,
+              "abs": 2.97,
+              "asp": 2790
+            },
+            "Kochi": {
+              "atv": 9664,
+              "abs": 3.55,
+              "asp": 2724
+            },
+            "Kodungallur": {
+              "atv": 4084,
+              "abs": 2.68,
+              "asp": 1522
+            },
+            "Kollam": {
+              "atv": 7155,
+              "abs": 3.67,
+              "asp": 1948
+            },
+            "Kottayam": {
+              "atv": 9033,
+              "abs": 3.82,
+              "asp": 2368
+            },
+            "Kozhikode": {
+              "atv": 9608,
+              "abs": 3.12,
+              "asp": 3076
+            },
+            "Palakkad": {
+              "atv": 5205,
+              "abs": 2.87,
+              "asp": 1813
+            },
+            "Pathanamthitta": {
+              "atv": 4101,
+              "abs": 2.97,
+              "asp": 1381
+            },
+            "Thalassery": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Thiruvalla": {
+              "atv": 7548,
+              "abs": 3.62,
+              "asp": 2084
+            },
+            "Thiruvananthapuram": {
+              "atv": 7232,
+              "abs": 4.06,
+              "asp": 1779
+            },
+            "Thrissur": {
+              "atv": 8866,
+              "abs": 9.07,
+              "asp": 977
+            }
+          }
+        },
+        "Pondicherry": {
+          "atv": 6246,
+          "abs": 3.94,
+          "asp": 1585,
+          "cities": {
+            "Pondicherry": {
+              "atv": 6528,
+              "abs": 3.89,
+              "asp": 1679
+            },
+            "Reddiarpalayam": {
+              "atv": 5712,
+              "abs": 4.04,
+              "asp": 1414
+            }
+          }
+        },
+        "Tamil Nadu": {
+          "atv": 7145,
+          "abs": 4.8,
+          "asp": 1489,
+          "cities": {
+            "Ambur": {
+              "atv": 5712,
+              "abs": 3.85,
+              "asp": 1482
+            },
+            "Arni": {
+              "atv": 4577,
+              "abs": 3.29,
+              "asp": 1393
+            },
+            "Attur": {
+              "atv": 3532,
+              "abs": 3.08,
+              "asp": 1146
+            },
+            "Chengalpet": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Chennai": {
+              "atv": 10826,
+              "abs": 6.69,
+              "asp": 1617
+            },
+            "Cheyyar": {
+              "atv": 3810,
+              "abs": 2.95,
+              "asp": 1290
+            },
+            "Coimbatore": {
+              "atv": 7376,
+              "abs": 4.13,
+              "asp": 1785
+            },
+            "Cuddalore": {
+              "atv": 4422,
+              "abs": 4.02,
+              "asp": 1100
+            },
+            "Dharmapuri": {
+              "atv": 4804,
+              "abs": 3.73,
+              "asp": 1287
+            },
+            "Dindigul": {
+              "atv": 5855,
+              "abs": 5.37,
+              "asp": 1090
+            },
+            "Erode": {
+              "atv": 5814,
+              "abs": 4.85,
+              "asp": 1199
+            },
+            "Gudiyatham": {
+              "atv": 4508,
+              "abs": 3.3,
+              "asp": 1366
+            },
+            "Hosur": {
+              "atv": 8302,
+              "abs": 4.09,
+              "asp": 2029
+            },
+            "Kallakurichi": {
+              "atv": 4798,
+              "abs": 4.07,
+              "asp": 1178
+            },
+            "Kancheepuram": {
+              "atv": 5936,
+              "abs": 3.85,
+              "asp": 1543
+            },
+            "Karaikal": {
+              "atv": 5003,
+              "abs": 4.09,
+              "asp": 1224
+            },
+            "Karaikudi": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Karur": {
+              "atv": 4877,
+              "abs": 4.9,
+              "asp": 995
+            },
+            "Krishnagiri": {
+              "atv": 5855,
+              "abs": 3.68,
+              "asp": 1592
+            },
+            "Kumbakonam": {
+              "atv": 4527,
+              "abs": 4.25,
+              "asp": 1064
+            },
+            "Madurai": {
+              "atv": 5245,
+              "abs": 4.22,
+              "asp": 1242
+            },
+            "Mayiladuturai": {
+              "atv": 5874,
+              "abs": 8.14,
+              "asp": 722
+            },
+            "Nagercoil": {
+              "atv": 8664,
+              "abs": 4.0,
+              "asp": 2166
+            },
+            "Namakkal": {
+              "atv": 5257,
+              "abs": 3.33,
+              "asp": 1580
+            },
+            "Pattukottai": {
+              "atv": 4237,
+              "abs": 3.19,
+              "asp": 1329
+            },
+            "Perambalur": {
+              "atv": 5263,
+              "abs": 3.72,
+              "asp": 1414
+            },
+            "Pollachi": {
+              "atv": 3619,
+              "abs": 4.43,
+              "asp": 817
+            },
+            "Ramanathapuram": {
+              "atv": 4253,
+              "abs": 3.43,
+              "asp": 1239
+            },
+            "Salem": {
+              "atv": 6446,
+              "abs": 4.61,
+              "asp": 1397
+            },
+            "Sivakasi": {
+              "atv": 3861,
+              "abs": 3.85,
+              "asp": 1004
+            },
+            "Thanjavur": {
+              "atv": 5684,
+              "abs": 3.83,
+              "asp": 1484
+            },
+            "Thiruvannamalai": {
+              "atv": 3731,
+              "abs": 2.94,
+              "asp": 1269
+            },
+            "Tiruchengode": {
+              "atv": 3888,
+              "abs": 3.85,
+              "asp": 1010
+            },
+            "Tiruchirapalli": {
+              "atv": 6521,
+              "abs": 4.47,
+              "asp": 1460
+            },
+            "Tirunelveli": {
+              "atv": 3949,
+              "abs": 3.27,
+              "asp": 1208
+            },
+            "Tirupattur": {
+              "atv": 4607,
+              "abs": 3.16,
+              "asp": 1457
+            },
+            "Tuticorin": {
+              "atv": 3395,
+              "abs": 3.22,
+              "asp": 1055
+            },
+            "Vellore": {
+              "atv": 7514,
+              "abs": 3.9,
+              "asp": 1926
+            },
+            "Villupuram": {
+              "atv": 3871,
+              "abs": 2.75,
+              "asp": 1406
+            }
+          }
+        },
+        "Telangana": {
+          "atv": 8952,
+          "abs": 4.09,
+          "asp": 2189,
+          "cities": {
+            "Adilabad": {
+              "atv": 3547,
+              "abs": 2.57,
+              "asp": 1378
+            },
+            "Gadwal": {
+              "atv": 2869,
+              "abs": 3.12,
+              "asp": 920
+            },
+            "Hanamkonda": {
+              "atv": 6912,
+              "abs": 4.19,
+              "asp": 1649
+            },
+            "Hyderabad": {
+              "atv": 10620,
+              "abs": 4.28,
+              "asp": 2483
+            },
+            "Karimnagar": {
+              "atv": 4396,
+              "abs": 2.8,
+              "asp": 1571
+            },
+            "Kazipet": {
+              "atv": 4836,
+              "abs": 3.9,
+              "asp": 1241
+            },
+            "Khammam": {
+              "atv": 5067,
+              "abs": 3.64,
+              "asp": 1392
+            },
+            "Kodad": {
+              "atv": 3029,
+              "abs": 3.04,
+              "asp": 998
+            },
+            "Kothagudem": {
+              "atv": 6969,
+              "abs": 5.35,
+              "asp": 1303
+            },
+            "Mahbubnagar": {
+              "atv": 3098,
+              "abs": 2.8,
+              "asp": 1106
+            },
+            "Mancheriyal": {
+              "atv": 5330,
+              "abs": 3.85,
+              "asp": 1384
+            },
+            "Nirmal": {
+              "atv": 3095,
+              "abs": 2.9,
+              "asp": 1066
+            },
+            "Nizamabad": {
+              "atv": 8488,
+              "abs": 5.64,
+              "asp": 1506
+            },
+            "Rangareddy": {
+              "atv": 5631,
+              "abs": 3.81,
+              "asp": 1479
+            },
+            "Sangareddy": {
+              "atv": 4040,
+              "abs": 2.9,
+              "asp": 1393
+            },
+            "Shadnagar": {
+              "atv": 4967,
+              "abs": 4.26,
+              "asp": 1166
+            },
+            "Shankarpally": {
+              "atv": 4939,
+              "abs": 3.91,
+              "asp": 1263
+            },
+            "Wanaparthy": {
+              "atv": 2846,
+              "abs": 2.86,
+              "asp": 995
+            }
+          }
+        }
+      }
+    },
+    "West": {
+      "atv": 6236,
+      "abs": 4.14,
+      "asp": 1505,
+      "states": {
+        "Chattisgarh": {
+          "atv": 7408,
+          "abs": 4.39,
+          "asp": 1688,
+          "cities": {
+            "Ambikapur": {
+              "atv": 5321,
+              "abs": 4.28,
+              "asp": 1243
+            },
+            "Bhilai": {
+              "atv": 6736,
+              "abs": 4.37,
+              "asp": 1541
+            },
+            "Bilaspur": {
+              "atv": 6129,
+              "abs": 4.15,
+              "asp": 1477
+            },
+            "Dhamtari": {
+              "atv": 4070,
+              "abs": 3.58,
+              "asp": 1135
+            },
+            "Durg": {
+              "atv": 8434,
+              "abs": 4.2,
+              "asp": 2011
+            },
+            "Jagdalpur": {
+              "atv": 6044,
+              "abs": 3.94,
+              "asp": 1534
+            },
+            "Korba": {
+              "atv": 7273,
+              "abs": 4.26,
+              "asp": 1708
+            },
+            "Raigarh": {
+              "atv": 8811,
+              "abs": 5.74,
+              "asp": 1535
+            },
+            "Raipur": {
+              "atv": 8566,
+              "abs": 4.57,
+              "asp": 1873
+            },
+            "Rajnandgaon": {
+              "atv": 8772,
+              "abs": 4.26,
+              "asp": 2058
+            }
+          }
+        },
+        "Gujarat": {
+          "atv": 7331,
+          "abs": 4.86,
+          "asp": 1510,
+          "cities": {
+            "Ahmedabad": {
+              "atv": 8848,
+              "abs": 5.52,
+              "asp": 1603
+            },
+            "Amreli": {
+              "atv": 4910,
+              "abs": 4.41,
+              "asp": 1113
+            },
+            "Anand": {
+              "atv": 7449,
+              "abs": 4.22,
+              "asp": 1764
+            },
+            "Ankaleswar": {
+              "atv": 5657,
+              "abs": 4.64,
+              "asp": 1220
+            },
+            "Bardoli": {
+              "atv": 6919,
+              "abs": 4.4,
+              "asp": 1574
+            },
+            "Bharuch": {
+              "atv": 5212,
+              "abs": 3.5,
+              "asp": 1490
+            },
+            "Bhavnagar": {
+              "atv": 5406,
+              "abs": 4.32,
+              "asp": 1252
+            },
+            "Bhuj": {
+              "atv": 5885,
+              "abs": 4.61,
+              "asp": 1276
+            },
+            "Billimora": {
+              "atv": 3452,
+              "abs": 2.9,
+              "asp": 1191
+            },
+            "Bopal": {
+              "atv": 8369,
+              "abs": 5.18,
+              "asp": 1616
+            },
+            "Chikhali": {
+              "atv": 5592,
+              "abs": 5.74,
+              "asp": 975
+            },
+            "Dahod": {
+              "atv": 4696,
+              "abs": 4.25,
+              "asp": 1104
+            },
+            "Dessa": {
+              "atv": 5021,
+              "abs": 4.36,
+              "asp": 1152
+            },
+            "Gandhidham": {
+              "atv": 6966,
+              "abs": 7.04,
+              "asp": 990
+            },
+            "Gandhinagar": {
+              "atv": 6949,
+              "abs": 3.71,
+              "asp": 1873
+            },
+            "Godhra": {
+              "atv": 4662,
+              "abs": 3.99,
+              "asp": 1169
+            },
+            "Gota": {
+              "atv": 4291,
+              "abs": 4.36,
+              "asp": 985
+            },
+            "Halol": {
+              "atv": 3583,
+              "abs": 3.89,
+              "asp": 922
+            },
+            "Himatnagar": {
+              "atv": 5168,
+              "abs": 5.02,
+              "asp": 1029
+            },
+            "Jamnagar": {
+              "atv": 3977,
+              "abs": 5.05,
+              "asp": 788
+            },
+            "Junagarh": {
+              "atv": 4508,
+              "abs": 4.74,
+              "asp": 951
+            },
+            "Kadi": {
+              "atv": 5066,
+              "abs": 4.13,
+              "asp": 1226
+            },
+            "Kalol": {
+              "atv": 5576,
+              "abs": 4.29,
+              "asp": 1298
+            },
+            "Mansa": {
+              "atv": 6518,
+              "abs": 5.13,
+              "asp": 1270
+            },
+            "Mehsana": {
+              "atv": 4666,
+              "abs": 4.09,
+              "asp": 1140
+            },
+            "Modasa": {
+              "atv": 4845,
+              "abs": 4.22,
+              "asp": 1149
+            },
+            "Morbi": {
+              "atv": 4338,
+              "abs": 4.54,
+              "asp": 956
+            },
+            "Nadiad": {
+              "atv": 7197,
+              "abs": 4.6,
+              "asp": 1565
+            },
+            "Navsari": {
+              "atv": 6910,
+              "abs": 4.08,
+              "asp": 1693
+            },
+            "Palanpur": {
+              "atv": 3786,
+              "abs": 3.35,
+              "asp": 1129
+            },
+            "Patan": {
+              "atv": 5339,
+              "abs": 4.04,
+              "asp": 1323
+            },
+            "Porbunder": {
+              "atv": 3437,
+              "abs": 3.9,
+              "asp": 881
+            },
+            "Rajkot": {
+              "atv": 6223,
+              "abs": 5.63,
+              "asp": 1105
+            },
+            "Sanand": {
+              "atv": 5129,
+              "abs": 4.24,
+              "asp": 1211
+            },
+            "Silvassa": {
+              "atv": 6571,
+              "abs": 4.69,
+              "asp": 1402
+            },
+            "Surat": {
+              "atv": 8382,
+              "abs": 4.99,
+              "asp": 1681
+            },
+            "Tharad": {
+              "atv": 4461,
+              "abs": 3.88,
+              "asp": 1151
+            },
+            "Unjha": {
+              "atv": 5390,
+              "abs": 3.79,
+              "asp": 1422
+            },
+            "Vadodara": {
+              "atv": 9549,
+              "abs": 5.49,
+              "asp": 1738
+            },
+            "Vadodara-Manjalpur": {
+              "atv": 6552,
+              "abs": 3.94,
+              "asp": 1664
+            },
+            "Valsad": {
+              "atv": 5509,
+              "abs": 4.01,
+              "asp": 1374
+            },
+            "Vapi": {
+              "atv": 10480,
+              "abs": 5.25,
+              "asp": 1997
+            },
+            "Veraval": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Visnagar": {
+              "atv": 4248,
+              "abs": 4.6,
+              "asp": 924
+            },
+            "Vyara": {
+              "atv": 4882,
+              "abs": 3.99,
+              "asp": 1223
+            }
+          }
+        },
+        "Madhya Pradesh": {
+          "atv": 6119,
+          "abs": 4.43,
+          "asp": 1380,
+          "cities": {
+            "Bairagarh": {
+              "atv": 12135,
+              "abs": 7.29,
+              "asp": 1665
+            },
+            "Balaghat": {
+              "atv": 3759,
+              "abs": 3.11,
+              "asp": 1210
+            },
+            "Betul": {
+              "atv": 5181,
+              "abs": 3.49,
+              "asp": 1484
+            },
+            "Bhopal": {
+              "atv": 8767,
+              "abs": 3.93,
+              "asp": 2233
+            },
+            "Burhanpur": {
+              "atv": 5021,
+              "abs": 4.65,
+              "asp": 1080
+            },
+            "Chhatarpur": {
+              "atv": 4771,
+              "abs": 5.54,
+              "asp": 860
+            },
+            "Chindwara": {
+              "atv": 5361,
+              "abs": 3.98,
+              "asp": 1348
+            },
+            "Damoh": {
+              "atv": 4645,
+              "abs": 4.08,
+              "asp": 1140
+            },
+            "Dewas": {
+              "atv": 4133,
+              "abs": 4.25,
+              "asp": 971
+            },
+            "Dhar": {
+              "atv": 2223,
+              "abs": 2.43,
+              "asp": 913
+            },
+            "Guna": {
+              "atv": 5754,
+              "abs": 4.25,
+              "asp": 1353
+            },
+            "Gwalior": {
+              "atv": 9021,
+              "abs": 4.68,
+              "asp": 1927
+            },
+            "Harda": {
+              "atv": 5329,
+              "abs": 4.19,
+              "asp": 1270
+            },
+            "Hoshangabad": {
+              "atv": 3131,
+              "abs": 3.09,
+              "asp": 1014
+            },
+            "Indore": {
+              "atv": 7403,
+              "abs": 4.55,
+              "asp": 1626
+            },
+            "Itarsi": {
+              "atv": 6213,
+              "abs": 6.7,
+              "asp": 927
+            },
+            "Jabalpur": {
+              "atv": 7249,
+              "abs": 5.58,
+              "asp": 1299
+            },
+            "Katni": {
+              "atv": 3558,
+              "abs": 3.99,
+              "asp": 893
+            },
+            "Khandwa": {
+              "atv": 7450,
+              "abs": 7.22,
+              "asp": 1031
+            },
+            "Khargoan": {
+              "atv": 2694,
+              "abs": 2.58,
+              "asp": 1045
+            },
+            "Khurai": {
+              "atv": 4573,
+              "abs": 4.47,
+              "asp": 1023
+            },
+            "Neemuch": {
+              "atv": 7654,
+              "abs": 4.67,
+              "asp": 1641
+            },
+            "Ratlam": {
+              "atv": 3968,
+              "abs": 4.02,
+              "asp": 988
+            },
+            "Rewa": {
+              "atv": 4152,
+              "abs": 2.96,
+              "asp": 1400
+            },
+            "Sagar": {
+              "atv": 3500,
+              "abs": 4.6,
+              "asp": 761
+            },
+            "Sangrauli": {
+              "atv": 4373,
+              "abs": 3.2,
+              "asp": 1366
+            },
+            "Satna": {
+              "atv": 4599,
+              "abs": 3.59,
+              "asp": 1281
+            },
+            "Sehore": {
+              "atv": 2196,
+              "abs": 2.34,
+              "asp": 938
+            },
+            "Shahdol": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Shujalpur": {
+              "atv": 2865,
+              "abs": 6.22,
+              "asp": 460
+            },
+            "Ujjain": {
+              "atv": 5834,
+              "abs": 5.07,
+              "asp": 1150
+            },
+            "Vidisha": {
+              "atv": 4406,
+              "abs": 3.35,
+              "asp": 1315
+            }
+          }
+        },
+        "Maharashtra": {
+          "atv": 5725,
+          "abs": 3.77,
+          "asp": 1520,
+          "cities": {
+            "Ahilyanagar": {
+              "atv": 3826,
+              "abs": 3.62,
+              "asp": 1058
+            },
+            "Akluj": {
+              "atv": 3384,
+              "abs": 3.43,
+              "asp": 986
+            },
+            "Akola": {
+              "atv": 5614,
+              "abs": 3.62,
+              "asp": 1550
+            },
+            "Akole": {
+              "atv": 2951,
+              "abs": 2.85,
+              "asp": 1034
+            },
+            "Ambad": {
+              "atv": 2764,
+              "abs": 2.74,
+              "asp": 1008
+            },
+            "Ambajogai": {
+              "atv": 4480,
+              "abs": 3.45,
+              "asp": 1297
+            },
+            "Amravati": {
+              "atv": 7148,
+              "abs": 3.65,
+              "asp": 1956
+            },
+            "Baramati": {
+              "atv": 5406,
+              "abs": 4.01,
+              "asp": 1348
+            },
+            "Barshi": {
+              "atv": 4015,
+              "abs": 2.96,
+              "asp": 1357
+            },
+            "Beed": {
+              "atv": 3342,
+              "abs": 2.52,
+              "asp": 1326
+            },
+            "Bhandara": {
+              "atv": 3011,
+              "abs": 2.79,
+              "asp": 1078
+            },
+            "Bhusawal": {
+              "atv": 3489,
+              "abs": 2.59,
+              "asp": 1348
+            },
+            "Boisar": {
+              "atv": 4677,
+              "abs": 3.36,
+              "asp": 1392
+            },
+            "Buldhana": {
+              "atv": 3587,
+              "abs": 2.96,
+              "asp": 1211
+            },
+            "Chandrapur": {
+              "atv": 4837,
+              "abs": 3.35,
+              "asp": 1446
+            },
+            "Dhule": {
+              "atv": 5802,
+              "abs": 4.01,
+              "asp": 1448
+            },
+            "Gangakhed": {
+              "atv": 3968,
+              "abs": 3.03,
+              "asp": 1309
+            },
+            "Hingoli": {
+              "atv": 2674,
+              "abs": 2.71,
+              "asp": 986
+            },
+            "Islampur": {
+              "atv": 2707,
+              "abs": 2.73,
+              "asp": 993
+            },
+            "Jalna": {
+              "atv": 3607,
+              "abs": 3.54,
+              "asp": 1020
+            },
+            "Kannad": {
+              "atv": 5763,
+              "abs": 8.66,
+              "asp": 665
+            },
+            "Karad": {
+              "atv": 3533,
+              "abs": 3.63,
+              "asp": 973
+            },
+            "Kolhapur": {
+              "atv": 4805,
+              "abs": 5.91,
+              "asp": 814
+            },
+            "Kopargaon": {
+              "atv": 3975,
+              "abs": 3.9,
+              "asp": 1020
+            },
+            "Lasur": {
+              "atv": 452,
+              "abs": 1.2,
+              "asp": 377
+            },
+            "Latur": {
+              "atv": 5098,
+              "abs": 3.41,
+              "asp": 1496
+            },
+            "MMR - Badlapur": {
+              "atv": 3794,
+              "abs": 3.46,
+              "asp": 1096
+            },
+            "MMR - Bhiwandi": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "MMR - Dadar": {
+              "atv": 8089,
+              "abs": 3.17,
+              "asp": 2549
+            },
+            "MMR - Kalyan": {
+              "atv": 6965,
+              "abs": 3.71,
+              "asp": 1879
+            },
+            "MMR - Mumbai": {
+              "atv": 7676,
+              "abs": 4.19,
+              "asp": 1831
+            },
+            "MMR - Navi Mumbai": {
+              "atv": 7415,
+              "abs": 3.87,
+              "asp": 1917
+            },
+            "MMR - Palghar": {
+              "atv": 3445,
+              "abs": 2.59,
+              "asp": 1328
+            },
+            "MMR - Panvel": {
+              "atv": 6797,
+              "abs": 3.75,
+              "asp": 1810
+            },
+            "MMR - Shahad": {
+              "atv": 4466,
+              "abs": 3.83,
+              "asp": 1166
+            },
+            "MMR - Thane": {
+              "atv": 8924,
+              "abs": 4.41,
+              "asp": 2025
+            },
+            "MMR - Vasai": {
+              "atv": 7336,
+              "abs": 3.75,
+              "asp": 1955
+            },
+            "MMR - Vashi": {
+              "atv": 12024,
+              "abs": 4.23,
+              "asp": 2844
+            },
+            "MMR Navi Mumbai": {
+              "atv": 4321,
+              "abs": 3.01,
+              "asp": 1437
+            },
+            "Majalgaon": {
+              "atv": 2681,
+              "abs": 2.31,
+              "asp": 1159
+            },
+            "Malegaon": {
+              "atv": 4241,
+              "abs": 4.7,
+              "asp": 902
+            },
+            "Miraj": {
+              "atv": 2797,
+              "abs": 2.73,
+              "asp": 1023
+            },
+            "Nagpur": {
+              "atv": 6020,
+              "abs": 3.54,
+              "asp": 1699
+            },
+            "Nanded": {
+              "atv": 5650,
+              "abs": 3.71,
+              "asp": 1523
+            },
+            "Nashik": {
+              "atv": 5630,
+              "abs": 4.16,
+              "asp": 1353
+            },
+            "Osmanabad": {
+              "atv": 3197,
+              "abs": 2.92,
+              "asp": 1093
+            },
+            "Pandharpur": {
+              "atv": 4313,
+              "abs": 4.24,
+              "asp": 1018
+            },
+            "Parbhani": {
+              "atv": 5422,
+              "abs": 3.02,
+              "asp": 1797
+            },
+            "Pimpalgaon": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            },
+            "Pune": {
+              "atv": 7192,
+              "abs": 4.0,
+              "asp": 1798
+            },
+            "Pusad": {
+              "atv": 2814,
+              "abs": 2.68,
+              "asp": 1050
+            },
+            "Risod": {
+              "atv": 8048,
+              "abs": 6.33,
+              "asp": 1271
+            },
+            "Sailu": {
+              "atv": 3570,
+              "abs": 2.99,
+              "asp": 1196
+            },
+            "Sambhaji nagar": {
+              "atv": 6869,
+              "abs": 4.2,
+              "asp": 1635
+            },
+            "Sangamner": {
+              "atv": 3647,
+              "abs": 3.33,
+              "asp": 1095
+            },
+            "Sangli": {
+              "atv": 4940,
+              "abs": 3.14,
+              "asp": 1575
+            },
+            "Satara": {
+              "atv": 5442,
+              "abs": 3.51,
+              "asp": 1551
+            },
+            "Shirpur": {
+              "atv": 3384,
+              "abs": 3.72,
+              "asp": 909
+            },
+            "Shirur": {
+              "atv": 4602,
+              "abs": 3.63,
+              "asp": 1269
+            },
+            "Shrirampur": {
+              "atv": 4132,
+              "abs": 3.05,
+              "asp": 1354
+            },
+            "Sillod": {
+              "atv": 2456,
+              "abs": 2.78,
+              "asp": 885
+            },
+            "Solapur": {
+              "atv": 6092,
+              "abs": 4.37,
+              "asp": 1394
+            },
+            "Udgir": {
+              "atv": 3860,
+              "abs": 2.85,
+              "asp": 1353
+            },
+            "Vaijapur": {
+              "atv": 4382,
+              "abs": 3.31,
+              "asp": 1325
+            },
+            "Waluj": {
+              "atv": 5665,
+              "abs": 3.56,
+              "asp": 1590
+            },
+            "Wardha": {
+              "atv": 4424,
+              "abs": 2.94,
+              "asp": 1504
+            },
+            "Warud": {
+              "atv": 3934,
+              "abs": 3.13,
+              "asp": 1258
+            },
+            "Washim": {
+              "atv": 3224,
+              "abs": 2.82,
+              "asp": 1143
+            },
+            "Yavatmal": {
+              "atv": 4925,
+              "abs": 2.87,
+              "asp": 1716
+            },
+            "Yeola": {
+              "atv": 4164,
+              "abs": 3.02,
+              "asp": 1378
+            }
+          }
+        },
+        "New Store": {
+          "atv": 0,
+          "abs": 0.0,
+          "asp": 0,
+          "cities": {
+            "New Store": {
+              "atv": 0,
+              "abs": 0.0,
+              "asp": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
